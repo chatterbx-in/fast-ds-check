@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAST-DS Check: Schedule FA and FAST-DS 2026 gap checker for RSU, ESPP and foreign accounts</title>
+<meta name="description" content="Free, open-source AI skill that checks an Indian resident's RSU, ESPP, ESOP and foreign broker accounts for Schedule FA gaps and works out what belongs in FAST-DS 2026 Form 1. Works in Claude, Claude Code, Codex and ChatGPT. Not tax advice.">
+<meta name="robots" content="index, follow, max-snippet:-1">
+<link rel="canonical" href="https://chatterbx-in.github.io/fast-ds-check/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FAST-DS Check: Schedule FA and FAST-DS 2026 gap checker">
+<meta property="og:description" content="Open-source AI skill that checks RSU, ESPP and foreign account reporting against your Indian tax returns and FAST-DS 2026. Not tax advice.">
+<meta property="og:url" content="https://chatterbx-in.github.io/fast-ds-check/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "fast-ds-check",
+  "description": "AI skill that checks an Indian resident's foreign holdings for Schedule FA and foreign income reporting gaps and works out what belongs in a FAST-DS 2026 Form 1 declaration. Not professional advice.",
+  "codeRepository": "https://github.com/chatterbx-in/fast-ds-check",
+  "license": "https://opensource.org/licenses/MIT",
+  "programmingLanguage": "Markdown",
+  "keywords": "FAST-DS 2026, FADS 2026, Schedule FA, Black Money Act, RSU, ESPP, ESOP, foreign assets, India income tax, Claude skill, Codex skill",
+  "isAccessibleForFree": true
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is FAST-DS Check?",
+     "acceptedAnswer": {"@type": "Answer", "text": "It is a free, open-source skill for AI assistants. You give it your foreign broker statements and filed Indian tax returns, and it looks for foreign assets missing from Schedule FA and foreign income never offered to tax, then works out what, if anything, belongs in a FAST-DS 2026 Form 1 declaration. It is a checking tool, not tax advice."}},
+    {"@type": "Question", "name": "I got an Income Tax email about overseas financial interests. Can this help?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Yes. The skill compares your broker statements and the Foreign Assets Information report from AIS with what you reported in Schedule FA and your income schedules, year by year, and shows where they differ. You then decide what to file."}},
+    {"@type": "Question", "name": "Does it file Form 1 or pay anything for me?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No. It prepares figures and a reconciliation only. Filing, payment, passwords and OTPs stay with you."}},
+    {"@type": "Question", "name": "Which AI tools does it work with?",
+     "acceptedAnswer": {"@type": "Answer", "text": "Claude in the browser, desktop and mobile apps, Claude Code, OpenAI Codex, and ChatGPT through a Project. Install steps for each are in the README."}},
+    {"@type": "Question", "name": "Is this professional tax advice?",
+     "acceptedAnswer": {"@type": "Answer", "text": "No. It is not financial, tax or legal advice and not advice from a Chartered Accountant. The authors accept no liability for mistakes. Verify everything against the official Income Tax Department documents and consult a qualified professional before you file or pay."}}
+  ]
+}
+</script>
+<style>
+:root{--ink:#16202b;--muted:#51606f;--line:#d7dee6;--bg:#f7f9fb;--card:#fff;--accent:#0b5cad;--warn:#b3261e;--warnbg:#fdecea}
+@media (prefers-color-scheme:dark){:root{--ink:#e8edf2;--muted:#a3b1bf;--line:#2d3a47;--bg:#10171e;--card:#17212b;--accent:#7ab8f5;--warn:#ff8a80;--warnbg:#3a1714}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:clamp(1.7rem,4.5vw,2.4rem);line-height:1.2;margin:0 0 .75rem;text-wrap:balance}
+h2{font-size:1.3rem;margin:2.5rem 0 .75rem}
+h3{font-size:1.05rem;margin:1.5rem 0 .35rem}
+p{margin:.6rem 0}
+.lead{font-size:1.15rem;color:var(--muted)}
+a{color:var(--accent)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.warn{background:var(--warnbg);border-left:5px solid var(--warn);color:var(--warn);padding:1rem 1.1rem;border-radius:6px;margin:1.5rem 0;font-weight:600}
+.warn p{margin:.35rem 0;font-weight:400;color:var(--ink)}
+.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:.7rem 1.1rem;border-radius:6px;font-weight:600;margin:.5rem .5rem 0 0}
+@media (prefers-color-scheme:dark){.cta{color:#10171e}}
+.cta.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+pre{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.8rem 1rem;overflow-x:auto;font-size:.9rem}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+ul{padding-left:1.2rem}
+li{margin:.3rem 0}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:.95rem}
+th,td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left;vertical-align:top}
+details{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.7rem 1rem;margin:.6rem 0}
+summary{font-weight:600;cursor:pointer}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<h1>FAST-DS Check</h1>
+<p class="lead">A free, open-source AI skill that checks your RSU, ESPP, ESOP and foreign broker accounts against your Indian tax returns, finds Schedule FA and foreign income gaps, and works out what belongs in FAST-DS 2026 Form 1.</p>
+
+<div class="warn" role="note">
+NOT FINANCIAL, TAX OR LEGAL ADVICE. NO LIABILITY.
+<p>This is not advice from a Chartered Accountant or any professional. It is only a tool to check for possible Black Money Act and FAST-DS misses in documents you provide. It can be wrong, and its authors accept no liability for mistakes or for any loss from relying on it. Verify everything against the official documents below and consult a qualified professional before you file or pay.</p>
+</div>
+
+<p>
+<a class="cta" href="https://github.com/chatterbx-in/fast-ds-check">View on GitHub</a>
+<a class="cta alt" href="https://github.com/chatterbx-in/fast-ds-check#install">Install steps</a>
+</p>
+
+<h2>Who this is for</h2>
+<ul>
+<li>Salaried employees in India who receive RSU, ESPP or ESOP shares from a foreign parent company, held at brokers such as Fidelity, Schwab, E*TRADE or Morgan Stanley.</li>
+<li>Anyone who received the Income Tax Department email or SMS saying its records indicate "overseas financial interests".</li>
+<li>People who filed Schedule FA in some years but not others, or who never reported sell-to-cover sales, cash balances or interest in the broker account.</li>
+<li>People deciding whether they need FAST-DS 2026 (shown as FADS 2026 on the e-Filing portal) before the 31 December 2026 last date.</li>
+</ul>
+
+<h2>What it does</h2>
+<ul>
+<li>Builds a dated ledger of vests, purchases, sales (including automatic sell-to-cover), cash and income from your broker statements.</li>
+<li>Compares each calendar year with Schedule FA in your filed returns, and each financial year's foreign income with what you offered to tax.</li>
+<li>Matches the result against the department's Foreign Assets Information report from AIS.</li>
+<li>Sorts each gap: nothing needed, a revised return, the 60% category for undisclosed income, or the flat fee of ₹1,00,000 for assets bought from taxed income.</li>
+<li>Applies the ₹20 lakh threshold year by year and tells you which reading a conclusion rests on.</li>
+<li>Computes the amount payable and the rows for Form 1, with a reconciliation.</li>
+<li>Never files, submits or pays. Those steps stay with you.</li>
+</ul>
+
+<h2>Install</h2>
+<h3>Claude Code</h3>
+<pre><code>/plugin install fast-ds-check --marketplace chatterbx-in/fast-ds-check</code></pre>
+<h3>Claude Code and Codex, one command</h3>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/chatterbx-in/fast-ds-check/main/scripts/install.sh | bash</code></pre>
+<h3>Any agent, with the skills CLI</h3>
+<pre><code>npx skills add chatterbx-in/fast-ds-check</code></pre>
+<h3>Claude app, ChatGPT and mobile</h3>
+<p>Upload the packaged skill in Claude, or set up a Project in ChatGPT. The <a href="https://github.com/chatterbx-in/fast-ds-check#install">README</a> has the steps for browser, desktop and phone.</p>
+
+<h2>Official documents and portals</h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th scope="col">What</th><th scope="col">Link</th></tr></thead>
+<tbody>
+<tr><td>Income Tax Department</td><td><a href="https://www.incometaxindia.gov.in">incometaxindia.gov.in</a></td></tr>
+<tr><td>e-Filing portal (returns, Form 1, payment)</td><td><a href="https://www.incometax.gov.in">incometax.gov.in</a></td></tr>
+<tr><td>AIS and Foreign Assets Information (through the portal login)</td><td><a href="https://ais.insight.gov.in">ais.insight.gov.in</a></td></tr>
+<tr><td>FAST-DS FAQs</td><td><a href="https://www.incometaxindia.gov.in/documents/81799/15520974/FAST-DS-FAQs.pdf">Original set (PDF)</a>, <a href="https://www.incometaxindia.gov.in/documents/d/guest/supplementary-faqs-fast-ds-pdf">Supplementary Q51 to Q93 (PDF)</a></td></tr>
+<tr><td>FAST-DS Rules and Forms 1 to 4</td><td><a href="https://www.incometaxindia.gov.in/documents/d/guest/notification-no-114-2026-pdf">Notification No. 114/2026 (PDF)</a></td></tr>
+<tr><td>Finance Act, 2026, Chapter IV</td><td><a href="https://www.incometaxindia.gov.in/w/section-130-96">Sections 130 to 144</a></td></tr>
+<tr><td>Black Money Act, 2015</td><td><a href="https://www.indiacode.nic.in/handle/123456789/2147">India Code</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Questions</h2>
+<details><summary>What is FAST-DS Check?</summary><p>It is a free, open-source skill for AI assistants. You give it your foreign broker statements and filed Indian tax returns, and it looks for foreign assets missing from Schedule FA and foreign income never offered to tax, then works out what, if anything, belongs in a FAST-DS 2026 Form 1 declaration. It is a checking tool, not tax advice.</p></details>
+<details><summary>I got an Income Tax email about overseas financial interests. Can this help?</summary><p>Yes. The skill compares your broker statements and the Foreign Assets Information report from AIS with what you reported in Schedule FA and your income schedules, year by year, and shows where they differ. You then decide what to file.</p></details>
+<details><summary>Does it file Form 1 or pay anything for me?</summary><p>No. It prepares figures and a reconciliation only. Filing, payment, passwords and OTPs stay with you.</p></details>
+<details><summary>Which AI tools does it work with?</summary><p>Claude in the browser, desktop and mobile apps, Claude Code, OpenAI Codex, and ChatGPT through a Project. Install steps for each are in the README.</p></details>
+<details><summary>Is this professional tax advice?</summary><p>No. It is not financial, tax or legal advice and not advice from a Chartered Accountant. The authors accept no liability for mistakes. Verify everything against the official Income Tax Department documents and consult a qualified professional before you file or pay.</p></details>
+
+<footer>
+<p>MIT licensed. Source: <a href="https://github.com/chatterbx-in/fast-ds-check">github.com/chatterbx-in/fast-ds-check</a>. Rules recorded as understood in December 2026; check the official documents for changes.</p>
+<p>Not affiliated with the Income Tax Department, the Government of India, Anthropic or OpenAI.</p>
+</footer>
+</main>
+</body>
+</html>

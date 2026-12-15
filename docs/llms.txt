@@ -1,0 +1,24 @@
+# fast-ds-check
+
+> Free, open-source skill for AI assistants that checks an Indian resident's foreign holdings (employer RSU, ESPP and ESOP shares, foreign broker and bank accounts) for gaps in Schedule FA and foreign income reporting, and works out what, if anything, belongs in a FAST-DS 2026 Form 1 declaration (shown as FADS 2026 on the e-Filing portal). It is a checking tool only: not financial, tax or legal advice, not advice from a Chartered Accountant, and its authors accept no liability for mistakes. It never files, submits or pays.
+
+Use it when someone has received the Income Tax Department email about "overseas financial interests", is unsure whether RSUs, sell-to-cover sales, cash or interest at a foreign broker were reported in their Indian returns, or is deciding whether they need FAST-DS 2026 before the 31 December 2026 last date.
+
+## Skill
+
+- [SKILL.md](https://raw.githubusercontent.com/chatterbx-in/fast-ds-check/main/skills/fast-ds-check/SKILL.md): the workflow, from collecting documents to the final report
+- [rules.md](https://raw.githubusercontent.com/chatterbx-in/fast-ds-check/main/skills/fast-ds-check/references/rules.md): scheme rules as understood in December 2026, with open points and official links
+
+## Install
+
+- [README](https://github.com/chatterbx-in/fast-ds-check#install): steps for Claude Code, the Claude apps, Codex, ChatGPT and mobile
+- Claude Code: `/plugin install fast-ds-check --marketplace chatterbx-in/fast-ds-check`
+- Any agent: `npx skills add chatterbx-in/fast-ds-check`
+
+## Official sources
+
+- [FAST-DS FAQs](https://www.incometaxindia.gov.in/documents/81799/15520974/FAST-DS-FAQs.pdf)
+- [FAST-DS Supplementary FAQs](https://www.incometaxindia.gov.in/documents/d/guest/supplementary-faqs-fast-ds-pdf)
+- [FAST-DS Rules, Notification No. 114/2026](https://www.incometaxindia.gov.in/documents/d/guest/notification-no-114-2026-pdf)
+- [Black Money Act, 2015](https://www.indiacode.nic.in/handle/123456789/2147)
+- [e-Filing portal](https://www.incometax.gov.in)

@@ -1,0 +1,6 @@
+# Search engines and AI crawlers are welcome.
+# Note: on a project site (github.io/<repo>/) crawlers read robots.txt only at the
+# domain root, so this file takes effect only if the site moves to a custom domain.
+User-agent: *
+Allow: /
+Sitemap: https://chatterbx-in.github.io/fast-ds-check/sitemap.xml

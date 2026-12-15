@@ -17,6 +17,15 @@ It works in Claude (browser, desktop and mobile), Claude Code, OpenAI Codex and 
 
 $${\color{red}\textbf{Not financial advice. No liability for mistakes. Verify with official sources.}}$$
 
+## Who this is for
+
+- You get RSU, ESPP or ESOP shares from a foreign parent company, held at a broker such as Fidelity, Schwab, E*TRADE or Morgan Stanley.
+- You received the Income Tax Department email or SMS saying its records indicate "overseas financial interests".
+- You filed Schedule FA in some years but not others, or never reported sell-to-cover sales, cash balances or interest in the broker account.
+- You are deciding whether you need FAST-DS 2026 (shown as FADS 2026 on the e-Filing portal) before the 31 December 2026 last date.
+
+Website: https://chatterbx-in.github.io/fast-ds-check/
+
 ## What it does
 
 - Builds a ledger of vests, purchases, sales (including sell-to-cover), cash and income from your broker statements.
@@ -154,6 +163,7 @@ chatgpt/               Instructions to paste into a ChatGPT Project
 dist/                  Packaged skill for the Claude app (.zip and .skill)
 scripts/install.sh     One-command installer for Claude Code and Codex
 scripts/build.sh       Rebuilds the packaged skill
+docs/                  Landing page, sitemap and llms.txt for GitHub Pages
 ```
 
 ## Privacy
