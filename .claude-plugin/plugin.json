@@ -1,0 +1,10 @@
+{
+  "name": "fast-ds-check",
+  "description": "Checks an Indian resident's foreign holdings (RSU, ESPP, ESOP, foreign broker and bank accounts) for Schedule FA and foreign income gaps, and works out what belongs in a FAST-DS 2026 Form 1 declaration. Not professional tax advice.",
+  "version": "1.0.0",
+  "author": { "name": "chatterbx-in" },
+  "homepage": "https://github.com/chatterbx-in/fast-ds-check",
+  "repository": "https://github.com/chatterbx-in/fast-ds-check",
+  "license": "MIT",
+  "keywords": ["india", "income-tax", "fast-ds", "schedule-fa", "rsu", "black-money-act"]
+}

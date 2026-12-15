@@ -1,0 +1,12 @@
+{
+  "name": "chatterbx",
+  "description": "Skills published by chatterbx-in",
+  "owner": { "name": "chatterbx-in" },
+  "plugins": [
+    {
+      "name": "fast-ds-check",
+      "source": "./",
+      "description": "Schedule FA and FAST-DS 2026 gap check for Indian residents with foreign shares or accounts. Not professional tax advice."
+    }
+  ]
+}
