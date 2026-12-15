@@ -2,7 +2,7 @@
 
 Recorded as understood in December 2026. Confirm against the current official text before relying on any line here. FAQ numbers refer to the Income Tax Department's FAQs on the scheme (original set and the supplementary set of 20 November 2026).
 
-Not professional advice. See the disclaimer in SKILL.md.
+Not financial, tax or legal advice, and no liability is accepted for mistakes. See the disclaimer in SKILL.md.
 
 ## Contents
 1. Sources
@@ -19,11 +19,16 @@ Not professional advice. See the disclaimer in SKILL.md.
 
 ## 1. Sources
 
-- Finance Act, 2026, Chapter IV (sections 130 to 144): the scheme.
-- FAST-DS Rules, 2026, CBDT Notification No. 114/2026: forms and valuation.
-- Income Tax Department FAQs on FAST-DS, and the Supplementary FAQs (Q51 to Q93).
-- Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015: sections 42, 43 (penalty for non-reporting), 49, 50 (prosecution).
+Official documents. Links can move; if one fails, start from https://www.incometaxindia.gov.in.
+
+- Finance Act, 2026, Chapter IV (sections 130 to 144), the scheme: https://www.incometaxindia.gov.in/w/section-130-96 (Gazette copy: https://egazette.gov.in/WriteReadData/2026/269757.pdf)
+- FAST-DS Rules, 2026 and Forms 1 to 4, CBDT Notification No. 114/2026: https://www.incometaxindia.gov.in/documents/d/guest/notification-no-114-2026-pdf
+- FAST-DS FAQs, original set: https://www.incometaxindia.gov.in/documents/81799/15520974/FAST-DS-FAQs.pdf
+- FAST-DS Supplementary FAQs (Q51 to Q93): https://www.incometaxindia.gov.in/documents/d/guest/supplementary-faqs-fast-ds-pdf
+- Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015, sections 42, 43 (penalty for non-reporting), 49, 50 (prosecution): https://www.indiacode.nic.in/handle/123456789/2147
 - Income-tax Act: section 49(2AA) for the cost of shares taxed as a perquisite.
+- e-Filing portal (Form 1, returns, payment): https://www.incometax.gov.in
+- AIS and the Foreign Assets Information report (through the e-Filing portal login): https://ais.insight.gov.in
 
 ## 2. Scheme outline and timeline
 

@@ -4,9 +4,18 @@ A skill for AI assistants that checks an Indian resident's foreign holdings (emp
 
 It works in Claude (app, browser and desktop), Claude Code, OpenAI Codex and ChatGPT.
 
-## Not professional advice
+## Disclaimer
 
-**This is not advice from a Chartered Accountant or any tax professional.** It is only a tool to check for possible Black Money Act and FAST-DS misses in documents you provide. The law, rules and FAQs can change, the skill can be wrong, and your facts may differ. Verify everything against the official text on incometaxindia.gov.in and the e-filing portal, and consult a qualified professional before you file or pay anything. Use it at your own risk.
+> [!CAUTION]
+> **NOT FINANCIAL, TAX OR LEGAL ADVICE. NO LIABILITY.**
+>
+> This is not advice from a Chartered Accountant, tax professional, lawyer or financial adviser. It is only a tool to check for possible Black Money Act and FAST-DS misses in documents you provide.
+>
+> The authors and contributors accept **no liability** for any mistake, omission, wrong figure, missed deadline, tax, interest, penalty, prosecution or other loss that results from using it. The law, rules and FAQs can change, the tool and the AI model running it can be wrong, and your facts may differ.
+>
+> You alone are responsible for what you file and pay. Verify everything against the official documents linked below, and consult a qualified professional before you act. Use it entirely at your own risk.
+
+$${\color{red}\textbf{Not financial advice. No liability for mistakes. Verify with official sources.}}$$
 
 ## What it does
 
@@ -94,6 +103,29 @@ Then start a chat, attach your documents, and ask it to check your foreign asset
 3. Ask: "Check my foreign assets for Schedule FA gaps and tell me what belongs in FAST-DS Form 1."
 4. Read the report, check it against the official FAQs, and file yourself if you agree with it.
 
+## Official documents and portals
+
+Always check these before relying on the tool's output. Government links can move; if one is broken, start from the Income Tax Department home page.
+
+| What | Link |
+| --- | --- |
+| Income Tax Department (law, notifications, FAQs) | https://www.incometaxindia.gov.in |
+| e-Filing portal (returns, Form 1 of FADS 2026, payment) | https://www.incometax.gov.in |
+| e-Filing portal login | https://eportal.incometax.gov.in/iec/foservices/#/login |
+| AIS and the Foreign Assets Information report (opens through the e-Filing portal after login) | https://ais.insight.gov.in |
+| FAST-DS FAQs, original set | https://www.incometaxindia.gov.in/documents/81799/15520974/FAST-DS-FAQs.pdf |
+| FAST-DS Supplementary FAQs (Q51 to Q93) | https://www.incometaxindia.gov.in/documents/d/guest/supplementary-faqs-fast-ds-pdf |
+| FAST-DS Rules and Forms 1 to 4, Notification No. 114/2026 | https://www.incometaxindia.gov.in/documents/d/guest/notification-no-114-2026-pdf |
+| Finance Act, 2026, Chapter IV (sections 130 to 144), the scheme | https://www.incometaxindia.gov.in/w/section-130-96 |
+| Finance Act, 2026, Gazette copy | https://egazette.gov.in/WriteReadData/2026/269757.pdf |
+| Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015 | https://www.indiacode.nic.in/handle/123456789/2147 |
+
+Where to find things on the portals:
+
+- **Form 1:** e-Filing portal, menu, e-File, Income Tax Forms, File Income Tax Forms, "Forms as per other Acts" tab, Form 1 of FADS 2026.
+- **Foreign Assets Information report:** log in to the e-Filing portal, open AIS, then Compliance Portal, Reports, Foreign Assets Information. It is a separate download from the main AIS PDF, one per calendar year.
+- **Filed returns:** e-Filing portal, e-File, Income Tax Returns, View Filed Returns, then download the full form.
+
 ## Repository layout
 
 ```
@@ -115,4 +147,4 @@ The rules in `references/rules.md` are dated December 2026. If an official FAQ, 
 
 ## Licence
 
-MIT. See `LICENSE`.
+MIT. See `LICENSE`. The software is provided "as is", without warranty of any kind, and the authors are not liable for any claim, damages or other liability arising from its use.

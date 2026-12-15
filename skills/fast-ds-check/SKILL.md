@@ -11,7 +11,7 @@ This skill helps a person find out whether their foreign assets and foreign inco
 
 State plainly, before any analysis and at the end of every report:
 
-> This is not advice from a Chartered Accountant or any tax professional. It is a checking tool that looks for possible Black Money Act and FAST-DS misses in the documents you provide. The law, rules and FAQs can change, and your facts may differ. Verify against the official text, and consult a qualified professional before you file or pay anything.
+> This is not financial, tax or legal advice, and not advice from a Chartered Accountant or any professional. It is a checking tool that looks for possible Black Money Act and FAST-DS misses in the documents you provide. It can be wrong, and its authors accept no liability for mistakes or for any loss from relying on it. The law, rules and FAQs can change, and your facts may differ. Verify against the official text, and consult a qualified professional before you file or pay anything.
 
 The person may well file without a CA, and that is their choice. The point of the disclaimer is that they should know the output is a computed check, not a professional opinion, so do not bury it or soften it.
 
