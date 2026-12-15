@@ -2,7 +2,7 @@
 
 A skill for AI assistants that checks an Indian resident's foreign holdings (employer RSU, ESPP and ESOP shares, foreign broker and bank accounts) for gaps in Schedule FA and foreign income reporting, and works out what, if anything, belongs in a FAST-DS 2026 Form 1 declaration.
 
-It works in Claude (app, browser and desktop), Claude Code, OpenAI Codex and ChatGPT.
+It works in Claude (browser, desktop and mobile), Claude Code, OpenAI Codex and ChatGPT (browser and mobile).
 
 ## Disclaimer
 
@@ -46,13 +46,15 @@ claude plugin install fast-ds-check@chatterbx
 
 The skill then triggers on its own when you ask about FAST-DS or Schedule FA, or you can call it as `/fast-ds-check:fast-ds-check`.
 
-### Claude app (browser, desktop, mobile)
+### Claude app in the browser or on desktop
 
-1. Download [`dist/fast-ds-check.skill`](https://github.com/chatterbx-in/fast-ds-check/raw/main/dist/fast-ds-check.skill).
-2. Add it as a skill where you manage skills in Claude (availability depends on your plan and organization settings).
+1. Download [`dist/fast-ds-check.zip`](https://github.com/chatterbx-in/fast-ds-check/raw/main/dist/fast-ds-check.zip).
+2. In Claude, open **Customize → Skills** (shown as **Plugins** on some accounts), choose to add a skill, and upload the ZIP. On Team and Enterprise plans your organization must allow skill uploads.
 3. Start a chat, attach your statements and returns, and ask: "Check my foreign assets for FAST-DS."
 
-If you cannot add skills, attach `skills/fast-ds-check/SKILL.md` and `skills/fast-ds-check/references/rules.md` to a chat or a Project and say "follow SKILL.md".
+Skills you upload are not reviewed by Anthropic, so read `SKILL.md` before you add it. [`dist/fast-ds-check.skill`](https://github.com/chatterbx-in/fast-ds-check/raw/main/dist/fast-ds-check.skill) is the same content in the `.skill` format, for apps that offer to save a skill from a file.
+
+Official help: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ### Claude Code and Codex together (one command)
 
@@ -84,17 +86,34 @@ npx skills add chatterbx-in/fast-ds-check
 
 Add `-g` for a user-wide install, or `-a claude-code -a codex` to pick agents.
 
-### ChatGPT in the browser (custom GPT or Project)
+### ChatGPT in the browser (Project)
 
-ChatGPT on the web has no one-command install, so set it up once by hand:
+ChatGPT on the web has no one-command install, so set it up once as a Project:
 
-1. Open ChatGPT, then **Explore GPTs → Create** (or create a **Project**).
-2. Paste the contents of [`chatgpt/gpt-instructions.md`](chatgpt/gpt-instructions.md) into **Instructions**.
-3. Under **Knowledge** (or Project files), upload `skills/fast-ds-check/SKILL.md` and `skills/fast-ds-check/references/rules.md`.
-4. Turn on **Code Interpreter & Data Analysis** and **Web Search**.
-5. Save it as private, or "Only me", unless you mean to share it.
+1. In ChatGPT, create a new **Project** and name it "FAST-DS Check".
+2. Paste the contents of [`chatgpt/gpt-instructions.md`](chatgpt/gpt-instructions.md) into the project's instructions.
+3. Add `skills/fast-ds-check/SKILL.md` and `skills/fast-ds-check/references/rules.md` to the project's files.
+4. Start a chat inside the project, attach your documents, and ask it to check your foreign assets.
 
-Then start a chat, attach your documents, and ask it to check your foreign assets.
+Custom GPTs are not the route for most people: OpenAI's help pages say personal ChatGPT accounts can no longer create or publish new GPTs. If your managed workspace still allows it, the same instructions and two files work in a GPT.
+
+Official help: [Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt).
+
+### Mobile apps (iPhone and Android)
+
+Neither mobile app installs a skill from a command, and uploading a skill is documented for Claude on the web and desktop only. Two routes work from a phone:
+
+**Claude mobile app**
+
+1. Easiest: add the skill once from a computer using the browser steps above, signed in to the same account, then use the mobile app as usual. Whether an uploaded skill is picked up in the mobile app is not stated in Anthropic's help pages, so test it with a short question first.
+2. Fallback that does not depend on skills: create a **Project**, add `SKILL.md` and `references/rules.md` from this repository to the project's files, and set the project instructions to "Follow SKILL.md for every request in this project." Then chat inside that project from your phone.
+
+**ChatGPT mobile app**
+
+1. Create the Project described above. Projects can be created and opened in the mobile app as well as on the web.
+2. Open the project on your phone, attach your documents, and ask it to check your foreign assets.
+
+On a phone, attach PDFs from your Files app or Drive. Long statement sets are easier to upload from a computer.
 
 ## How to use it
 
@@ -131,8 +150,8 @@ Where to find things on the portals:
 ```
 .claude-plugin/        Claude Code plugin and marketplace manifests
 skills/fast-ds-check/  The skill: SKILL.md and references/rules.md
-chatgpt/               Instructions to paste into a custom GPT or Project
-dist/                  Packaged fast-ds-check.skill for the Claude app
+chatgpt/               Instructions to paste into a ChatGPT Project
+dist/                  Packaged skill for the Claude app (.zip and .skill)
 scripts/install.sh     One-command installer for Claude Code and Codex
 scripts/build.sh       Rebuilds the packaged skill
 ```
